@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f1f3f3;
+}
+
+header {
+    background-color: white;
+    padding: 15px;
+}
+
+.head1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.head1 h2 {
+    display: flex;
+    align-items: center;
+}
+
+.nav nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav a {
+    color: black;
+    text-decoration: none;
+}
+
+.nav button {
+    padding: 10px 25px;
+    background-color: white;
+    border: 3px solid #23e5db;
+    border-radius: 20px;
+}
+
+.head2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    border: 2px solid #002f34;
+    padding: 10px;
+    gap: 10px;
+}
+
+.dropdown input {
+    padding: 5px;
+    border: none;
+}
+
+.search {
+    display: flex;
+    flex: 1;
+}
+
+.search input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #002f34;
+}
+
+.search button {
+    background-color: #002f34;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cards > div {
+    width: 23%;
+    background-color: white;
+    border: 1px solid lightgray;
+}
+
+.cards img {
+    width: 100%;
+    height: 180px;
+}
+
+.cards p {
+    padding-left: 10px;
+    font-size: 14px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #002f34;
+    color: white;
+    padding: 20px;
+}
