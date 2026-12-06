@@ -1,0 +1,415 @@
+
+/* Basic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #202033;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    min-height: 70px;
+    padding: 15px 8%;
+    background-color: #111827;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c4b5fd;
+    border-bottom-color: #a78bfa;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 340px;
+    padding: 75px 20px;
+
+    background: linear-gradient(120deg, #6d28d9, #9333ea);
+    color: #ffffff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 12px 25px;
+
+    background-color: #ffffff;
+    color: #6d28d9;
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #ede9fe;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Shared Section Styling */
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #202033;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+/* CSS Flexbox Cards */
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.flex-card {
+    position: relative;
+    width: 260px;
+    min-height: 240px;
+    padding: 30px 24px;
+
+    background-color: #ffffff;
+    border: 1px solid transparent;
+    border-top: 5px solid transparent;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 20px rgba(31, 41, 55, 0.06);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    cursor: pointer;
+
+    transition: transform 0.3s,
+                box-shadow 0.3s,
+                border-color 0.3s;
+}
+
+.flex-icon {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.flex-card h3 {
+    color: #292936;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.flex-card p {
+    color: #777782;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.flex-card:hover {
+    transform: translateY(-8px);
+    border-top-color: #8053e8;
+    box-shadow: 0 14px 28px rgba(109, 40, 217, 0.14);
+}
+
+/* Pseudo Classes */
+.pseudo-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.pseudo-box {
+    width: 190px;
+    padding: 28px 15px;
+
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    color: #303047;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.pseudo-box:first-child {
+    background-color: #ede9fe;
+    border-color: #a78bfa;
+}
+
+.pseudo-box:nth-child(2) {
+    background-color: #f3e8ff;
+    border-color: #c084fc;
+}
+
+.pseudo-box:nth-child(3) {
+    background-color: #f5f3ff;
+    border-color: #8b5cf6;
+}
+
+.pseudo-box:last-child {
+    background-color: #e9d5ff;
+    border-color: #a855f7;
+}
+
+.pseudo-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(109, 40, 217, 0.14);
+}
+
+/* Creative Hover Effects */
+.hover-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.hover-card {
+    position: relative;
+    width: 280px;
+    height: 190px;
+
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(109, 40, 217, 0.12);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+/* Text inside hover cards */
+.normal-text,
+.hover-text {
+    position: absolute;
+    font-size: 18px;
+    font-weight: bold;
+    transition: opacity 0.3s ease;
+}
+
+.normal-text {
+    color: #ffffff;
+    opacity: 1;
+}
+
+.hover-text {
+    color: #ffffff;
+    opacity: 0;
+}
+
+/* Change text when hovering */
+.hover-card:hover .normal-text {
+    opacity: 0;
+}
+
+.hover-card:hover .hover-text {
+    opacity: 1;
+}
+
+/* Card movement and shadow */
+.hover-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(109, 40, 217, 0.25);
+}
+
+/* Pseudo Element Tooltip */
+.tooltip-section {
+    overflow: visible;
+}
+
+.tooltip-button {
+    position: relative;
+    padding: 13px 24px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #7c3aed;
+    color: #ffffff;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.tooltip-button::after {
+    content: attr(data-tooltip);
+
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 12px);
+
+    transform: translateX(-50%) translateY(5px);
+
+    width: max-content;
+    max-width: 230px;
+    padding: 9px 12px;
+
+    background-color: #111827;
+    color: #ffffff;
+
+    border-radius: 5px;
+    font-size: 12px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.3s;
+}
+
+.tooltip-button:hover::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Focus Pseudo Class */
+.focus-form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.focus-form input {
+    width: 230px;
+    padding: 13px 15px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+
+    outline: none;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.focus-form input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.16);
+}
+
+.focus-form button {
+    padding: 13px 24px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #7c3aed;
+    color: #ffffff;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.focus-form button:hover {
+    background-color: #6d28d9;
+}
+
+/* Footer */
+.footer {
+    padding: 22px 15px;
+    background-color: #111827;
+    color: #d1d5db;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+}

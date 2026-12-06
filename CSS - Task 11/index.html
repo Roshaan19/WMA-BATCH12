@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Flexbox & CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#home" class="logo">CSS Playground</a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#flexbox">Flexbox</a></li>
+            <li><a href="#pseudo-classes">Pseudo Classes</a></li>
+            <li><a href="#hover-effects">Hover Effects</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Master Flexbox &amp; CSS</h1>
+
+            <p>
+                Learn CSS Flexbox, Pseudo Classes and Pseudo Elements
+                with practical examples and interactive hover effects.
+            </p>
+
+            <a href="#flexbox" class="hero-button">
+                Explore Examples
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- CSS Flexbox Section -->
+        <section class="section" id="flexbox">
+
+            <h2>✦ CSS Flexbox</h2>
+
+            <p class="section-description">
+                Hover over the cards and explore their behavior.
+            </p>
+
+            <div class="flex-container">
+
+                <div class="flex-card">
+                    <div class="flex-icon">📦</div>
+                    <h3>Flex Container</h3>
+                    <p>
+                        Learn how display flex arranges child elements
+                        in a row.
+                    </p>
+                </div>
+
+                <div class="flex-card">
+                    <div class="flex-icon">🎯</div>
+                    <h3>Alignment</h3>
+                    <p>
+                        Control elements using justify-content
+                        and align-items.
+                    </p>
+                </div>
+
+                <div class="flex-card">
+                    <div class="flex-icon">📐</div>
+                    <h3>Flex Wrap</h3>
+                    <p>
+                        Understand how items move to the next row
+                        automatically.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pseudo Classes Section -->
+        <section class="section" id="pseudo-classes">
+
+            <h2>✦ Pseudo Classes</h2>
+
+            <p class="section-description">
+                See how CSS selects elements in different positions.
+            </p>
+
+            <div class="pseudo-container">
+
+                <div class="pseudo-box">First Child</div>
+                <div class="pseudo-box">Second Child</div>
+                <div class="pseudo-box">Nth Child</div>
+                <div class="pseudo-box">Last Child</div>
+
+            </div>
+        </section>
+
+        <!-- Creative Hover Effects Section -->
+        <section class="section" id="hover-effects">
+
+            <h2>✦ Creative Hover Effects</h2>
+
+            <p class="section-description">
+                Hover over the cards to see the effects.
+            </p>
+
+            <div class="hover-container">
+
+                <div class="hover-card">
+                    <span class="normal-text">Hover Me 01</span>
+                    <span class="hover-text">Explore 01 →</span>
+                </div>
+
+                <div class="hover-card">
+                    <span class="normal-text">Hover Me 02</span>
+                    <span class="hover-text">Explore 02 →</span>
+                </div>
+
+                <div class="hover-card">
+                    <span class="normal-text">Hover Me 03</span>
+                    <span class="hover-text">Explore 03 →</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pseudo Element Tooltip Section -->
+        <section class="section tooltip-section">
+
+            <h2>✦ Pseudo Element Tooltip</h2>
+
+            <p class="section-description">
+                Hover over the button to show a tooltip created with ::after.
+            </p>
+
+            <button class="tooltip-button"
+                data-tooltip="This tooltip is created using CSS!">
+                Hover for Tooltip
+            </button>
+
+        </section>
+
+        <!-- Focus Pseudo Class Section -->
+        <section class="section focus-section">
+
+            <h2>✦ Focus Pseudo Class</h2>
+
+            <p class="section-description">
+                Click inside an input field to see the focus effect.
+            </p>
+
+            <form class="focus-form">
+
+                <input
+                    type="text"
+                    placeholder="Enter your name"
+                    aria-label="Enter your name"
+                >
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    aria-label="Enter your email"
+                >
+
+                <button type="button">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>CSS Playground | Practice. Learn. Create.</p>
+    </footer>
+
+</body>
+</html>
