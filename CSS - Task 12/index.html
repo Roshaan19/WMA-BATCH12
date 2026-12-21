@@ -1,302 +1,449 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        * {
-            padding: 0;
-            margin: 0;
-            box-sizing: border-box;
-        }
 
-        body {
-            font-family: 'Times New Roman', Times, serif;
-        }
+    <title>Airbnb Homepage</title>
+    <link rel="stylesheet" href="./style.css">
 
-        header {
-            display: flex;
-            height: 70px;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 50px;
-            position: sticky;
-        }
-        .logo img {
-            height: 40px;
-        }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        a{
-            text-decoration: none;
-            color: black;
-            font-size: 20px;
-        }
-
-        .search {
-            height: 66px;
-            width: 850px;
-            display: flex;
-            margin: 25px auto;
-            padding: 7px 10px;
-            align-items: center;
-            border-radius: 50px;
-            border: 1px solid #dddddd;
-        }
-
-        .search-item {
-            flex: 1;
-            padding: 5px 20px;
-            border-right: 1px solid #dddddd;
-        }
-
-        .search-item b {
-            font-size: 12px;
-            font-weight: normal;
-            color: #222222;
-        }
-
-        .search-item p {
-            font-size: 14px;
-            color: #717171; 
-            margin-top: 5px;
-        }
-
-        .search-btn {
-            height: 50px;
-            width: 50px;
-            border-radius: 50%;
-            background-color: #ff385c;
-            color: white;
-            font-size: 20px;
-            border: none;
-        }
-
-        .row1 {
-            display: flex;
-            align-items: center;
-            /* justify-content: space-between; */
-            padding: 0 50px;
-        }
-
-        .item1{
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin-right: 20px;
-        }
-
-        main {
-            margin: 50px;
-        }
-     </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
+    <!-- HEADER -->
 
     <header>
 
-        <div class="logo">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs2Ik-Jkr134J5oFwctPiKBygVf0sg3TSSFwh5hk5nPQ&s=10" alt="">
-        </div>
-        <nav>
-            <a href="all">All</a>
-            <a href="homes">Homes</a>
-            <a href="hotels">Hotels</a>
-            <a href="experiences">Experiences</a>
-            <a href="services">Services</a>
+        <!-- TOP NAVIGATION -->
+
+        <nav class="top-nav">
+
+            <div class="logo">
+                Airbnb
+            </div>
+
+            <div class="nav-center">
+                <a href="#">Stays</a>
+                <a href="#">Experiences</a>
+            </div>
+
+            <div class="nav-right">
+                <button>Airbnb your home</button>
+                <button>Menu</button>
+                <button class="profile-btn">☰ 👤</button>
+            </div>
+
         </nav>
 
-        <div class="right">
-            <button>☻</button>
-            <button>☰</button>
-            <h3>Become a host</h3>
-            
+        <!-- SEARCH BAR -->
+
+        <div class="search-bar">
+
+            <div class="search-item">
+                <b>Where</b>
+                <p>Search destinations</p>
+            </div>
+
+            <div class="search-item">
+                <b>Check in</b>
+                <p>Add dates</p>
+            </div>
+
+            <div class="search-item">
+                <b>Check out</b>
+                <p>Add dates</p>
+            </div>
+
+            <div class="search-item">
+                <b>Who</b>
+                <p>Add guests</p>
+            </div>
+
+            <button class="search-btn">⌕</button>
+
         </div>
+
+        <!-- CATEGORIES -->
+
+        <nav class="categories">
+
+            <div class="category">
+                <span>🏠</span>
+                <p>Icons</p>
+            </div>
+
+            <div class="category">
+                <span>🏕️</span>
+                <p>Cabins</p>
+            </div>
+
+            <div class="category">
+                <span>🏖️</span>
+                <p>Beachfront</p>
+            </div>
+
+            <div class="category">
+                <span>🏡</span>
+                <p>Amazing views</p>
+            </div>
+
+            <div class="category">
+                <span>🌲</span>
+                <p>National parks</p>
+            </div>
+
+            <div class="category">
+                <span>🏊</span>
+                <p>Amazing pools</p>
+            </div>
+
+            <div class="category">
+                <span>🏰</span>
+                <p>Castles</p>
+            </div>
+
+            <div class="category">
+                <span>🌳</span>
+                <p>Countryside</p>
+            </div>
+
+        </nav>
 
     </header>
 
-    <div class="search">
 
-        <div class="search-item">
-            <b>Where</b>
-            <p>Search destinations</p>
-        </div>
-
-        <div class="search-item">
-            <b>When</b>
-            <p>Add dates</p>
-        </div>
-
-        <div class="search-item">
-            <b>Who</b>
-            <p>Add guests</p>
-        </div>
-
-        <button class="search-btn">⌕</button>
-
-    </div>
-
-
-    <br><br><br>
-
-    <hr>
-
-    <br><br><br>
+    <!-- MAIN -->
 
     <main>
-        <div class="row1">
-            <h2>Homes in Karachi Central</h2>
-            <br>
-            <br><br><br>
-            <div class="item1">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-        </div>
-        <br><br><br>
-        <hr>
-        <br><br><br>
-        <div class="row1">
-            <h2>Homes in Karachi Central</h2>
-            <br>
-            <div class="item1">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-        </div>
-        <br><br><br>
-        <hr>
-        <br><br><br>
-        <div class="row1">
-            <h2>Homes in Karachi Central</h2>
-            <br>
-            <div class="item1">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-            <div class="item2">
-                <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1397691517383623253/original/634b9d0f-fb6a-4f4d-b6f5-3d5044b98724.jpeg?im_w=960" width="200px" alt="">
-                <p>Rooms in Karachi</p>
-                <p style="font-weight: bold; font-size: 16px; color: #555252;">$58 for two nights</p>
-             </div>
-        </div>
+
+        <section class="listings">
+
+            <h2>Popular homes</h2>
+
+            <div class="property-grid">
+
+                <!-- CARD 1 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700"
+                    alt="Modern house">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Luxury villa in California</span>
+                            <span class="rating">★ 4.95</span>
+                        </div>
+
+                        <p>Mountain and garden views</p>
+                        <p>Dec 25 – 30</p>
+
+                        <p class="price">
+                            <strong>$250</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 2 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700"
+                    alt="Modern interior">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Modern home in Miami</span>
+                            <span class="rating">★ 4.88</span>
+                        </div>
+
+                        <p>Beautiful architecture</p>
+                        <p>Dec 20 – 25</p>
+
+                        <p class="price">
+                            <strong>$180</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 3 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=700"
+                    alt="Beautiful house">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Family home in Texas</span>
+                            <span class="rating">★ 4.92</span>
+                        </div>
+
+                        <p>Peaceful neighbourhood</p>
+                        <p>Dec 22 – 27</p>
+
+                        <p class="price">
+                            <strong>$150</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 4 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700"
+                    alt="Luxury interior">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Luxury apartment</span>
+                            <span class="rating">★ 4.89</span>
+                        </div>
+
+                        <p>City and skyline views</p>
+                        <p>Dec 26 – 30</p>
+
+                        <p class="price">
+                            <strong>$210</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 5 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700"
+                    alt="Wooden cabin">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Cozy cabin in the forest</span>
+                            <span class="rating">★ 4.97</span>
+                        </div>
+
+                        <p>Surrounded by nature</p>
+                        <p>Jan 2 – 7</p>
+
+                        <p class="price">
+                            <strong>$130</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 6 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=700"
+                    alt="Beach house">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Beach house in Florida</span>
+                            <span class="rating">★ 4.91</span>
+                        </div>
+
+                        <p>Ocean views</p>
+                        <p>Jan 5 – 10</p>
+
+                        <p class="price">
+                            <strong>$290</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 7 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700"
+                    alt="Interior design">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Designer apartment</span>
+                            <span class="rating">★ 4.86</span>
+                        </div>
+
+                        <p>Stylish interiors</p>
+                        <p>Jan 8 – 12</p>
+
+                        <p class="price">
+                            <strong>$175</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 8 -->
+
+                <article class="property-card">
+
+                    <img class="property-image"
+                    src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700"
+                    alt="Country house">
+
+                    <button class="favorite">♡</button>
+
+                    <div class="property-info">
+
+                        <div class="property-title">
+                            <span>Country house</span>
+                            <span class="rating">★ 4.93</span>
+                        </div>
+
+                        <p>Quiet countryside</p>
+                        <p>Jan 10 – 15</p>
+
+                        <p class="price">
+                            <strong>$195</strong> night
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <footer>
-        <div class="row1">
-            <h2>Inspiration for Getaway</h2>
-            <pre>West Palm Beach 
-Villa rentals
-Destin 
-Apartment rentals
-Washington 
-Condo rentals
-Sacramento 
-Vacation rentals
-Jersey City 
-House rentals
-Dubai 
-Vacation rentals
-Broken Bow 
-Cottage rentals
-Portland 
-Apartment rentals
-Minneapolis 
-Vacation rentals
-Dublin 
-Condo rentals
-Oahu 
-Condo rentals
-San Juan 
-House rentals
-Gulf Shores 
-Villa rentals
-San Antonio 
-Apartment rentals
-Dallas 
-Villa rentals
-Chicago 
-Monthly Rentals
-Daytona Beach 
-Apartment rentals
 
-Show more</pre>
-            <p>© 2024 Airbnb, Inc. All rights reserved</p>
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2 class="footer-title">Inspiration for future getaways</h2>
+
+        <div class="footer-links">
+
+            <!-- SUPPORT -->
+
+            <div class="footer-column">
+
+                <h3>Support</h3>
+
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">AirCover</a></li>
+                    <li><a href="#">Anti-discrimination</a></li>
+                    <li><a href="#">Disability support</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- HOSTING -->
+
+            <div class="footer-column">
+
+                <h3>Hosting</h3>
+
+                <ul>
+                    <li><a href="#">Airbnb your home</a></li>
+                    <li><a href="#">Airbnb your experience</a></li>
+                    <li><a href="#">Hosting resources</a></li>
+                    <li><a href="#">Community forum</a></li>
+                    <li><a href="#">Hosting responsibly</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- AIRBNB -->
+
+            <div class="footer-column">
+
+                <h3>Airbnb</h3>
+
+                <ul>
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">New features</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Investors</a></li>
+                    <li><a href="#">Gift cards</a></li>
+                </ul>
+
+            </div>
+
         </div>
 
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Airbnb, Inc. All rights reserved.</p>
+
+            <div class="bottom-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Sitemap</a>
+            </div>
+
+        </div>
+
+    </footer>
+
 </body>
+
 </html>

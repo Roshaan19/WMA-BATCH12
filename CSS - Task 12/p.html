@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/e7e04d35f2.js" crossorigin="anonymous"></script>
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: cursive;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: white;
+            color: #222;
+        }
+
+        header {
+            padding: 25px 5%;
+            border-bottom: 1px solid #cccc;
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            color: #ff385c;
+            font-size: 30px;
+            font-weight: 800;
+        }
+
+        .nav-center {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-center a {
+            text-decoration: none;
+            color: #717171;
+            font-size: 15px;
+            padding: 12px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .nav-center a:hover {
+            color: black;
+            background-color: #f7f7f7;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-right button{
+            border: none;
+            background: transparent;
+            padding: 12px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .nav-right button:hover{
+            background-color: #f7f7f7;
+        }
+         .profile-btn {
+            border:1px solid #dddddd !important;
+         }
+
+         .search-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 800px;
+            margin: auto;
+            
+         }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="top-nav">
+            <div class="logo">
+                Airbnb
+            </div>
+            <div class="nav-center">
+                <a href="#">Stays</a>
+                <a href="#">Experiences</a>
+            </div>
+            <div class="nav-right">
+                <button>Airbnb your home</button>
+                <button>Menu</button>
+                <button class="profile-btn"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-user"></i></button>
+            </div>
+        </nav>
+        <div class="search-bar">
+            <div class="search-item">
+                <b>Where</b>
+                <p>Search destinations</p>
+            </div>
+            <div class="search-item">
+                <b>Check in</b>
+                <p>Add Dates</p>
+            </div>
+            <div class="search-item">
+                <b>Check out</b>
+                <p>Add Dates</p>
+            </div>
+            <div class="search-item">
+                <b>Who</b>
+                <p>Add guests</p>
+            </div>
+            <div class="search-btn">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+        <nav class="categories">
+            <div class="category">
+                <span> <i class="fa-solid fa-house-chimney"></i></span>
+                 <p>Cabins</p>
+            </div>
+
+            <div class="category">
+                 <span><i class="fa-solid fa-umbrella-beach"></i></span>
+                 <p>Beachfront</p>
+            </div>
+
+            <div class="category">
+                 <span><i class="fa-solid fa-mountain-sun"></i></span>
+                 <p>Amazing views</p>
+            </div>
+
+            <div class="category">
+                 <span><i class="fa-solid fa-tree"></i></span>
+                 <p>National parks</p>
+            </div>
+
+            <div class="category">
+                 <span><i class="fa-solid fa-person-swimming"></i></span>
+                 <p>Amazing pools</p>
+            </div>
+
+            <div class="category">
+                 <span><i class="fa-solid fa-chess-rook"></i></span>
+                 <p>Castles</p>
+            </div>
+
+            <div class="category">
+                 <span><i class="fa-solid fa-wheat-awn"></i></span>
+                 <p>Countryside</p>
+            </div>
+        </nav>
+    </header>
+</body>
+</html>
