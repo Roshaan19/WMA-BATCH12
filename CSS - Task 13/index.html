@@ -1,914 +1,363 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>CauseHouse - Nonprofit Digital Studio</title>
-
-    <!-- GOOGLE FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <!-- FONT AWESOME -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+    <title>Document</title>
     <style>
-
-        /* GENERAL */
-
         * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'DM Sans', sans-serif;
-            background: #f7f6f1;
-            color: #172b27;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        button {
-            font-family: inherit;
-            cursor: pointer;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1250px;
-            margin: auto;
-        }
-
-        .section-label {
-            color: #64836b;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
-
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 42px;
-            line-height: 1.2;
-            margin-bottom: 20px;
-        }
-
-        .section-description {
-            color: #66736c;
-            line-height: 1.8;
-            max-width: 650px;
-        }
-
-
-        /* HEADER */
-
-        header {
-            background: #f7f6f1;
-            padding: 22px 0;
-            border-bottom: 1px solid #e5e5dd;
-        }
-
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 27px;
-            font-weight: 800;
-            letter-spacing: -1px;
-        }
-
-        .logo span {
-            color: #78956f;
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 30px;
-        }
-
-        .nav-links a {
-            font-size: 14px;
-            font-weight: 600;
-            color: #45554c;
-            transition: 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: #82996c;
-        }
-
-        .nav-links a::after {
-            content: "";
-            display: block;
-            width: 0;
-            height: 2px;
-            background: #82996c;
-            transition: 0.3s;
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        .nav-btn {
-            background: #203b32;
-            color: white;
-            border: none;
-            padding: 13px 22px;
-            border-radius: 5px;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .nav-btn:hover {
-            background: #78956f;
-            transform: translateY(-2px);
-        }
-
-
-        /* HERO */
-
-        .hero {
-            background: #203b32;
-            color: white;
-            padding: 100px 0;
-            overflow: hidden;
-        }
-
-        .hero-content {
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            align-items: center;
-            gap: 60px;
-        }
-
-        .hero-text .section-label {
-            color: #b2c69e;
-        }
-
-        .hero h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(42px, 5vw, 65px);
-            line-height: 1.15;
-            margin-bottom: 25px;
-        }
-
-        .hero h1 span {
-            color: #b2c69e;
-        }
-
-        .hero-text p {
-            color: #d0d9d1;
-            line-height: 1.9;
-            font-size: 16px;
-            margin-bottom: 30px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .primary-btn {
-            background: #b2c69e;
-            color: #203b32;
-            padding: 15px 25px;
-            border-radius: 5px;
-            font-weight: 700;
-            border: none;
-            transition: 0.3s;
-        }
-
-        .primary-btn:hover {
-            background: white;
-            transform: translateY(-3px);
-        }
-
-        .secondary-btn {
-            background: transparent;
-            color: white;
-            padding: 15px 25px;
-            border: 1px solid #a7b9a8;
-            border-radius: 5px;
-            transition: 0.3s;
-        }
-
-        .secondary-btn:hover {
-            background: white;
-            color: #203b32;
-        }
-
-        .hero-image {
-            position: relative;
-        }
-
-        .hero-image img {
-            width: 100%;
-            height: 400px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .hero-image::before {
-            content: "";
-            position: absolute;
-            width: 100px;
-            height: 100px;
-            border: 2px solid #b2c69e;
-            top: -20px;
-            right: -20px;
-            z-index: 0;
-        }
-
-        .hero-image img {
-            position: relative;
-            z-index: 1;
-        }
-
-
-        /* STATISTICS */
-
-        .stats {
-            background: #e9eee3;
-            padding: 45px 0;
-        }
-
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 25px;
-            text-align: center;
-        }
-
-        .stat-item h2 {
-            font-size: 38px;
-            color: #315644;
-            margin-bottom: 8px;
-        }
-
-        .stat-item p {
-            color: #65756b;
-            font-size: 14px;
-        }
-
-
-        /* ABOUT */
-
-        .about {
-            padding: 100px 0;
-        }
-
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 70px;
-            align-items: center;
-        }
-
-        .about-image img {
-            width: 100%;
-            height: 450px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .about-text h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
-
-        .about-text p {
-            color: #68746d;
-            line-height: 1.9;
-            margin-bottom: 20px;
-        }
-
-        .about-points {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .about-point {
-            display: flex;
-            gap: 15px;
-            align-items: flex-start;
-        }
-
-        .about-point i {
-            color: #78956f;
-            font-size: 20px;
-            margin-top: 4px;
-        }
-
-        .about-point h3 {
-            font-size: 16px;
-            margin-bottom: 5px;
-        }
-
-        .about-point p {
-            font-size: 13px;
-            margin: 0;
-        }
-
-
-        /* TESTIMONIAL */
-
-        .testimonial {
-            background: #203b32;
-            color: white;
-            padding: 75px 0;
-            text-align: center;
-        }
-
-        .testimonial-content {
-            max-width: 850px;
-            margin: auto;
-        }
-
-        .stars {
-            color: #d2bc79;
-            font-size: 23px;
-            margin-bottom: 25px;
-        }
-
-        .testimonial h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 35px;
-            margin-bottom: 25px;
-        }
-
-        .testimonial blockquote {
-            color: #d2ddd3;
-            font-size: 17px;
-            line-height: 1.9;
-            font-style: italic;
-        }
-
-        .testimonial h4 {
-            margin-top: 25px;
-            color: #b2c69e;
-        }
-
-
-        /* WHO WE SERVE */
-
-        .audience {
-            padding: 100px 0;
-        }
-
-        .center-heading {
-            text-align: center;
-            margin-bottom: 55px;
-        }
-
-        .center-heading .section-description {
-            margin: auto;
-        }
-
-        .audience-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
-
-        .audience-card {
-            background: white;
-            padding: 30px 25px;
-            border: 1px solid #e5e5dd;
-            border-radius: 8px;
-            transition: 0.3s;
-        }
-
-        .audience-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
-            border-color: #78956f;
-        }
-
-        .card-number {
-            color: #78956f;
-            font-weight: 700;
-            font-size: 14px;
-        }
-
-        .audience-card i {
-            font-size: 30px;
-            color: #78956f;
-            margin: 25px 0;
-        }
-
-        .audience-card h3 {
-            font-size: 18px;
-            margin-bottom: 15px;
-        }
-
-        .audience-card p {
-            font-size: 13px;
-            line-height: 1.8;
-            color: #718078;
-        }
-
-
-        /* CERTIFIED PARTNERS */
-
-        .partners {
-            background: #e9eee3;
-            padding: 85px 0;
-        }
-
-        .partners-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
-
-        .partner-card {
-            background: white;
-            padding: 30px 15px;
-            text-align: center;
-            border-radius: 6px;
-            transition: 0.3s;
-        }
-
-        .partner-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .partner-card i {
-            font-size: 30px;
-            color: #64836b;
-            margin-bottom: 15px;
-        }
-
-        .partner-card h3 {
-            font-size: 15px;
-        }
-
-        .partner-card p {
-            color: #718078;
-            font-size: 12px;
-            margin-top: 8px;
-        }
-
-
-        /* CASE STUDIES */
-
-        .case-studies {
-            padding: 100px 0;
-        }
-
-        .case-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-            margin-top: 40px;
-        }
-
-        .case-card {
-            background: white;
-            border-radius: 8px;
-            overflow: hidden;
-            transition: 0.3s;
-        }
-
-        .case-card:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
-        }
-
-        .case-card img {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .case-info {
-            padding: 25px;
-        }
-
-        .case-info span {
-            color: #78956f;
-            font-size: 12px;
-            font-weight: 700;
-        }
-
-        .case-info h3 {
-            margin: 12px 0;
-            font-size: 20px;
-        }
-
-        .case-info p {
-            color: #718078;
-            font-size: 14px;
-            line-height: 1.7;
-        }
-
-        .case-info a {
-            display: inline-block;
-            color: #315644;
-            font-weight: 700;
-            font-size: 13px;
-            margin-top: 20px;
-        }
-
-        .case-info a:hover {
-            text-decoration: underline;
-        }
-
-
-        /* HOW WE WORK */
-
-        .process {
-            background: #e9eee3;
-            padding: 100px 0;
-        }
-
-        .process-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 25px;
-            margin-top: 50px;
-        }
-
-        .process-card {
-            position: relative;
-            padding: 25px;
-            background: white;
-            border-radius: 8px;
-        }
-
-        .process-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 45px;
-            height: 4px;
-            background: #78956f;
-        }
-
-        .process-card span {
-            font-size: 35px;
-            font-weight: 800;
-            color: #a5b99b;
-        }
-
-        .process-card h3 {
-            margin: 20px 0 12px;
-        }
-
-        .process-card p {
-            font-size: 13px;
-            color: #718078;
-            line-height: 1.8;
-        }
-
-
-        /* CONTACT */
-
-        .contact {
-            padding: 100px 0;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 60px;
-        }
-
-        .contact-info h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
-
-        .contact-info p {
-            color: #718078;
-            line-height: 1.8;
-            margin-bottom: 25px;
-        }
-
-        .contact-detail {
-            display: flex;
-            gap: 12px;
-            margin-bottom: 20px;
-            align-items: center;
-        }
-
-        .contact-detail i {
-            color: #78956f;
-            font-size: 19px;
-        }
-
-        .contact-form {
-            background: white;
-            padding: 35px;
-            border: 1px solid #e5e5dd;
-            border-radius: 8px;
-        }
-
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 13px;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 14px;
-            border: 1px solid #dddddd;
-            border-radius: 5px;
-            outline: none;
-            font-family: inherit;
-            font-size: 14px;
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus {
-            border-color: #78956f;
-            box-shadow: 0 0 0 2px rgba(120,149,111,0.15);
-        }
-
-        .form-group textarea {
-            height: 120px;
-            resize: vertical;
-        }
-
-        .submit-btn {
-            width: 100%;
-            background: #203b32;
-            color: white;
-            padding: 15px;
-            border: none;
-            border-radius: 5px;
-            font-weight: 700;
-            transition: 0.3s;
-        }
-
-        .submit-btn:hover {
-            background: #78956f;
-        }
-
-
-        /* FINAL CTA */
-
-        .final-cta {
-            background: #203b32;
-            color: white;
-            padding: 80px 0;
-            text-align: center;
-        }
-
-        .final-cta h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
-
-        .final-cta p {
-            color: #d0d9d1;
-            margin-bottom: 30px;
-        }
-
-
-        /* FOOTER */
-
-        footer {
-            background: #172b27;
-            color: white;
-            padding: 65px 0 25px;
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr 1fr 1fr;
-            gap: 35px;
-            padding-bottom: 45px;
-        }
-
-        .footer-about p {
-            color: #b9c5bc;
-            font-size: 13px;
-            line-height: 1.9;
-            margin-top: 20px;
-            max-width: 280px;
-        }
-
-        .footer-column h3 {
-            font-size: 15px;
-            margin-bottom: 22px;
-        }
-
-        .footer-column ul {
-            list-style: none;
-        }
-
-        .footer-column li {
-            margin-bottom: 14px;
-        }
-
-        .footer-column a {
-            color: #b9c5bc;
-            font-size: 13px;
-            transition: 0.3s;
-        }
-
-        .footer-column a:hover {
-            color: #b2c69e;
-            padding-left: 5px;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid #40534a;
-            padding-top: 25px;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 20px;
-            color: #b9c5bc;
-            font-size: 12px;
-        }
-
-        .social-icons {
-            display: flex;
-            gap: 18px;
-        }
-
-        .social-icons a {
-            transition: 0.3s;
-        }
-
-        .social-icons a:hover {
-            color: #b2c69e;
-        }
-
-
-        /* RESPONSIVE */
-
-        @media (max-width: 1000px) {
-
-            .audience-grid,
-            .process-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .partners-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .footer-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .hero-content {
-                gap: 30px;
-            }
-
-        }
-
-
-        @media (max-width: 700px) {
-
-            .navbar {
-                flex-wrap: wrap;
-                gap: 20px;
-            }
-
-            .nav-links {
-                order: 3;
-                width: 100%;
-                justify-content: center;
-                flex-wrap: wrap;
-                gap: 15px;
-            }
-
-            .nav-btn {
-                padding: 10px 15px;
-            }
-
-            .hero {
-                padding: 65px 0;
-            }
-
-            .hero-content,
-            .about-grid,
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .hero-image img {
-                height: 300px;
-            }
-
-            .section-title,
-            .about-text h2,
-            .contact-info h2 {
-                font-size: 34px;
-            }
-
-            .stats-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 35px;
-            }
-
-            .audience-grid,
-            .process-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .case-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .about-image img {
-                height: 320px;
-            }
-
-            .form-row {
-                grid-template-columns: 1fr;
-            }
-
-        }
-
-
-        @media (max-width: 450px) {
-
-            .audience-grid,
-            .process-grid,
-            .partners-grid,
-            .footer-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .hero h1 {
-                font-size: 40px;
-            }
-
-            .final-cta h2 {
-                font-size: 32px;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-            }
-
-            .contact-form {
-                padding: 20px;
-            }
-
-        }
-
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #252525;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #c47a45;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #555555;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #c47a45;
+}
+
+.nav-btn {
+    background-color: #252525;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 4px;
+}
+
+.nav-btn:hover {
+    background-color: #c47a45;
+}
+
+.hero {
+    background-color: #f7f5f1;
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.small-heading {
+    color: #c47a45;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #c47a45;
+}
+
+.hero-text > p:not(.small-heading) {
+    color: #666666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn {
+    background-color: #c47a45;
+    color: white;
+    padding: 13px 18px;
+    border-radius: 4px;
+}
+
+.primary-btn:hover {
+    background-color: #252525;
+}
+
+.secondary-btn {
+    padding: 13px 18px;
+    border: 1px solid #252525;
+    border-radius: 4px;
+}
+
+.secondary-btn:hover {
+    background-color: #252525;
+    color: white;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.about {
+    padding: 80px 0;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about-text h2 span {
+    color: #c47a45;
+}
+
+.about-text > p:not(.small-heading) {
+    color: #666666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.text-link {
+    color: #c47a45;
+    font-weight: bold;
+}
+
+.text-link:hover {
+    color: #252525;
+}
+
+.services {
+    background-color: #f7f5f1;
+    padding: 80px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+}
+
+.section-heading h2 span {
+    color: #c47a45;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #eeeeee;
+}
+
+.service-card i {
+    color: #c47a45;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+.service-card:hover {
+    background-color: #252525;
+    color: white;
+}
+
+.service-card:hover p {
+    color: #dddddd;
+}
+
+.work {
+    padding: 80px 0;
+}
+
+.work-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.work-text {
+    width: 50%;
+}
+
+.work-text h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.work-text h2 span {
+    color: #c47a45;
+}
+
+.work-text p {
+    color: #666666;
+    line-height: 1.7;
+}
+
+.work-image {
+    width: 50%;
+}
+
+.work-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #252525;
+    color: white;
+    padding-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.footer-content p {
+    color: #cccccc;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    font-size: 20px;
+}
+
+.social-links a:hover {
+    color: #c47a45;
+}
+
+.copyright {
+    border-top: 1px solid #444444;
+    text-align: center;
+    padding: 18px;
+    color: #cccccc;
+    font-size: 13px;
+}
+
+.logo {
+    position: relative;
+}
+
+.logo::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background-color: #c47a45;
+    transition: 0.3s;
+}
+
+.logo:hover::after {
+    width: 100%;
+}
+
+input:focus {
+    outline: 2px solid #c47a45;
+}
     </style>
-
 </head>
-
-
 <body>
-
-
-    <!-- HEADER -->
-
     <header>
-
         <div class="container">
-
             <nav class="navbar">
 
                 <a href="#" class="logo">
@@ -919,33 +368,24 @@
                     <a href="#about">About</a>
                     <a href="#services">Services</a>
                     <a href="#work">Our Work</a>
-                    <a href="#process">How We Work</a>
                 </div>
 
-                <a href="#contact">
-                    <button class="nav-btn">Work With Us <i class="fa-solid fa-arrow-right"></i></button>
+                <a href="#contact" class="nav-btn">
+                    Contact Us <i class="fa-solid fa-arrow-right"></i>
                 </a>
 
             </nav>
-
         </div>
-
     </header>
-
-
-    <!-- HERO -->
 
     <main>
 
         <section class="hero">
-
             <div class="container hero-content">
 
                 <div class="hero-text">
 
-                    <div class="section-label">
-                        NONPROFIT DIGITAL STUDIO
-                    </div>
+                    <p class="small-heading">NONPROFIT DIGITAL STUDIO</p>
 
                     <h1>
                         Build the house your
@@ -953,770 +393,131 @@
                     </h1>
 
                     <p>
-                        Websites, fundraising systems, CRM, analytics,
-                        and campaign infrastructure designed to work
-                        together for growing mission-driven teams.
+                        We create websites and digital solutions
+                        to help organizations grow and make
+                        a positive difference.
                     </p>
 
                     <div class="hero-buttons">
-
-                        <a href="#contact" class="primary-btn">
-                            Work With Us <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-
-                        <a href="#services" class="secondary-btn">
-                            Explore Services
-                        </a>
-
+                        <a href="#contact" class="primary-btn">Work With Us</a>
+                        <a href="#services" class="secondary-btn">Explore Services</a>
                     </div>
 
                 </div>
 
-
                 <div class="hero-image">
-
-                    <img
-                    src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900"
-                    alt="Modern architecture">
-
+                    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Modern building">
                 </div>
 
             </div>
-
         </section>
-
-
-        <!-- STATISTICS -->
-
-        <section class="stats">
-
-            <div class="container stats-grid">
-
-                <div class="stat-item">
-                    <h2>$10M+</h2>
-                    <p>Fundraising systems supported</p>
-                </div>
-
-                <div class="stat-item">
-                    <h2>50+</h2>
-                    <p>Nonprofit clients served</p>
-                </div>
-
-                <div class="stat-item">
-                    <h2>16+</h2>
-                    <p>Services under one roof</p>
-                </div>
-
-                <div class="stat-item">
-                    <h2>100%</h2>
-                    <p>Mission-focused work</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
 
         <section class="about" id="about">
-
-            <div class="container about-grid">
+            <div class="container about-content">
 
                 <div class="about-image">
-
-                    <img
-                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
-                    alt="Creative workspace">
-
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900" alt="Team working">
                 </div>
-
 
                 <div class="about-text">
 
-                    <div class="section-label">
-                        ABOUT CAUSEHOUSE
-                    </div>
+                    <p class="small-heading">ABOUT US</p>
 
-                    <h2>
-                        Websites, fundraising systems,
-                        and growth infrastructure.
-                    </h2>
+                    <h2>Helping good causes <span>grow stronger.</span></h2>
 
                     <p>
-                        We help nonprofit teams build the digital
-                        systems behind sustainable growth.
-                        From high-converting websites to CRM-connected
-                        campaigns, everything works together.
+                        CauseHouse helps organizations build
+                        their online presence through creative
+                        design and modern technology.
                     </p>
 
-                    <div class="about-points">
-
-                        <div class="about-point">
-                            <i class="fa-solid fa-circle-check"></i>
-
-                            <div>
-                                <h3>Systems, not one-off projects</h3>
-                                <p>Every touchpoint works as one connected system.</p>
-                            </div>
-                        </div>
-
-                        <div class="about-point">
-                            <i class="fa-solid fa-circle-check"></i>
-
-                            <div>
-                                <h3>Creative with accountability</h3>
-                                <p>Design and reporting work together.</p>
-                            </div>
-                        </div>
-
-                        <div class="about-point">
-                            <i class="fa-solid fa-circle-check"></i>
-
-                            <div>
-                                <h3>Connected infrastructure</h3>
-                                <p>Website, CRM and fundraising form one ecosystem.</p>
-                            </div>
-                        </div>
-
-                    </div>
+                    <a href="#contact" class="text-link">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
 
                 </div>
 
             </div>
-
         </section>
 
-
-        <!-- TESTIMONIAL -->
-
-        <section class="testimonial">
-
-            <div class="container testimonial-content">
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
-                <h2>What our clients have to say</h2>
-
-                <blockquote>
-                    "Yeshaya was thoughtful and carefully considered
-                    the very specific communication needs of our
-                    small organization. Within an hour of our meeting
-                    I had a detailed plan to share with our team."
-                </blockquote>
-
-                <h4>Heather K.</h4>
-
-                <p>Director of Advocacy and Engagement</p>
-
-            </div>
-
-        </section>
-
-
-        <!-- WHO WE SERVE -->
-
-        <section class="audience" id="services">
-
+        <section class="services" id="services">
             <div class="container">
 
-                <div class="center-heading">
-
-                    <div class="section-label">
-                        WHO WE SERVE
-                    </div>
-
-                    <h2 class="section-title">
-                        Built for teams that need every system working together.
-                    </h2>
-
-                    <p class="section-description">
-                        From fast-moving campaigns to established
-                        nonprofit teams, we build digital infrastructure
-                        behind growth and fundraising.
-                    </p>
-
+                <div class="section-heading">
+                    <p class="small-heading">WHAT WE DO</p>
+                    <h2>Our <span>Services</span></h2>
                 </div>
 
+                <div class="services-grid">
 
-                <div class="audience-grid">
+                    <div class="service-card">
+                        <i class="fa-solid fa-laptop"></i>
+                        <h3>Website Design</h3>
+                        <p>We create beautiful and user-friendly websites.</p>
+                    </div>
 
-                    <article class="audience-card">
-
-                        <span class="card-number">01</span>
-
-                        <br>
-
-                        <i class="fa-solid fa-hand-holding-heart"></i>
-
-                        <h3>Nonprofits ready to grow</h3>
-
-                        <p>
-                            Organizations that need websites,
-                            donor journeys and reporting systems.
-                        </p>
-
-                    </article>
-
-
-                    <article class="audience-card">
-
-                        <span class="card-number">02</span>
-
-                        <br>
-
-                        <i class="fa-solid fa-bullhorn"></i>
-
-                        <h3>Advocacy & campaign teams</h3>
-
-                        <p>
-                            Campaigns that need landing pages,
-                            supporter funnels and fast systems.
-                        </p>
-
-                    </article>
-
-
-                    <article class="audience-card">
-
-                        <span class="card-number">03</span>
-
-                        <br>
-
+                    <div class="service-card">
                         <i class="fa-solid fa-chart-line"></i>
-
-                        <h3>Fundraising teams</h3>
-
-                        <p>
-                            Donation flows and CRM-connected
-                            supporter journeys.
-                        </p>
-
-                    </article>
-
-
-                    <article class="audience-card">
-
-                        <span class="card-number">04</span>
-
-                        <br>
-
-                        <i class="fa-solid fa-building"></i>
-
-                        <h3>Mission-driven organizations</h3>
-
-                        <p>
-                            Teams modernizing outdated websites
-                            and disconnected tools.
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CERTIFIED PARTNERS -->
-
-        <section class="partners">
-
-            <div class="container">
-
-                <div class="center-heading">
-
-                    <div class="section-label">
-                        CERTIFIED PARTNERS
+                        <h3>Digital Strategy</h3>
+                        <p>We help organizations improve their digital presence.</p>
                     </div>
 
-                    <h2 class="section-title">
-                        The platforms nonprofits already rely on.
-                    </h2>
-
-                    <p class="section-description">
-                        We connect the digital tools that help
-                        organizations grow and manage their missions.
-                    </p>
-
-                </div>
-
-
-                <div class="partners-grid">
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-cloud"></i>
-                        <h3>Salesforce</h3>
-                        <p>Nonprofit CRM</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-hand-holding-dollar"></i>
-                        <h3>Donorbox</h3>
-                        <p>Donations and giving</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-envelope"></i>
-                        <h3>Engaging Networks</h3>
-                        <p>Advocacy and email</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-credit-card"></i>
-                        <h3>Fundraise Up</h3>
-                        <p>Online giving</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-users"></i>
-                        <h3>Circle</h3>
-                        <p>Communities</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-database"></i>
-                        <h3>Blackbaud</h3>
-                        <p>Nonprofit CRM</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-chart-pie"></i>
-                        <h3>Analytics</h3>
-                        <p>Reporting systems</p>
-                    </div>
-
-                    <div class="partner-card">
-                        <i class="fa-solid fa-gears"></i>
-                        <h3>Automation</h3>
-                        <p>Connected tools</p>
+                    <div class="service-card">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        <h3>Fundraising</h3>
+                        <p>We help connect organizations with their supporters.</p>
                     </div>
 
                 </div>
 
             </div>
-
         </section>
 
+        <section class="work" id="work">
+            <div class="container work-content">
 
-        <!-- CASE STUDIES -->
+                <div class="work-text">
+                    <p class="small-heading">OUR WORK</p>
 
-        <section class="case-studies" id="work">
-
-            <div class="container">
-
-                <div class="section-label">
-                    CASE STUDIES
-                </div>
-
-                <h2 class="section-title">
-                    What growth looks like in practice.
-                </h2>
-
-                <p class="section-description">
-                    Digital foundations built for nonprofits
-                    and mission-driven organizations.
-                </p>
-
-
-                <div class="case-grid">
-
-                    <article class="case-card">
-
-                        <img
-                        src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=700"
-                        alt="Community">
-
-                        <div class="case-info">
-
-                            <span>01 / HUMANITARIAN</span>
-
-                            <h3>Taabu Club</h3>
-
-                            <p>
-                                A place to belong, connecting
-                                communities through digital systems.
-                            </p>
-
-                            <a href="#">Explore Project →</a>
-
-                        </div>
-
-                    </article>
-
-
-                    <article class="case-card">
-
-                        <img
-                        src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=700"
-                        alt="Children">
-
-                        <div class="case-info">
-
-                            <span>02 / NONPROFIT</span>
-
-                            <h3>Child Arise</h3>
-
-                            <p>
-                                Digital infrastructure supporting
-                                children and families.
-                            </p>
-
-                            <a href="#">Explore Project →</a>
-
-                        </div>
-
-                    </article>
-
-
-                    <article class="case-card">
-
-                        <img
-                        src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=700"
-                        alt="Community support">
-
-                        <div class="case-info">
-
-                            <span>03 / COMMUNITY</span>
-
-                            <h3>It's Lifey</h3>
-
-                            <p>
-                                A supportive community for widows
-                                and mission-driven growth.
-                            </p>
-
-                            <a href="#">Explore Project →</a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- HOW WE WORK -->
-
-        <section class="process" id="process">
-
-            <div class="container">
-
-                <div class="center-heading">
-
-                    <div class="section-label">
-                        HOW WE WORK
-                    </div>
-
-                    <h2 class="section-title">
-                        How we build the house.
-                    </h2>
-
-                    <p class="section-description">
-                        From strategy to systems, built to scale.
-                    </p>
-
-                </div>
-
-
-                <div class="process-grid">
-
-                    <article class="process-card">
-
-                        <span>01</span>
-
-                        <h3>Lay the foundation</h3>
-
-                        <p>
-                            We audit your website, donor journey
-                            and systems to understand what needs
-                            improvement.
-                        </p>
-
-                    </article>
-
-
-                    <article class="process-card">
-
-                        <span>02</span>
-
-                        <h3>Frame the structure</h3>
-
-                        <p>
-                            We shape the messaging, user experience
-                            and donation flow into a clear structure.
-                        </p>
-
-                    </article>
-
-
-                    <article class="process-card">
-
-                        <span>03</span>
-
-                        <h3>Wire the house</h3>
-
-                        <p>
-                            We connect websites, fundraising flows,
-                            CRM systems and reporting.
-                        </p>
-
-                    </article>
-
-
-                    <article class="process-card">
-
-                        <span>04</span>
-
-                        <h3>Make it livable</h3>
-
-                        <p>
-                            We improve the full experience
-                            and help your organization grow.
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT -->
-
-        <section class="contact" id="contact">
-
-            <div class="container contact-grid">
-
-                <div class="contact-info">
-
-                    <div class="section-label">
-                        GET IN TOUCH
-                    </div>
-
-                    <h2>
-                        Tell us what you're building.
-                    </h2>
+                    <h2>Building a better future through <span>digital solutions.</span></h2>
 
                     <p>
-                        Share your mission and how we can help.
-                        Let's build something meaningful together.
+                        We combine creativity and technology
+                        to create meaningful digital experiences.
                     </p>
-
-                    <div class="contact-detail">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>hello@causehouse.co</span>
-                    </div>
-
-                    <div class="contact-detail">
-                        <i class="fa-solid fa-clock"></i>
-                        <span>Response within one business day</span>
-                    </div>
-
-                    <div class="contact-detail">
-                        <i class="fa-solid fa-calendar"></i>
-                        <span>Free strategy consultation</span>
-                    </div>
-
                 </div>
 
-
-                <form class="contact-form">
-
-                    <div class="form-row">
-
-                        <div class="form-group">
-
-                            <label>Name *</label>
-
-                            <input type="text"
-                            placeholder="Your name" required>
-
-                        </div>
-
-
-                        <div class="form-group">
-
-                            <label>Email *</label>
-
-                            <input type="email"
-                            placeholder="Your email" required>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <label>Organization</label>
-
-                        <input type="text"
-                        placeholder="Organization name">
-
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <label>Phone</label>
-
-                        <input type="tel"
-                        placeholder="Your phone number">
-
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <label>Message *</label>
-
-                        <textarea
-                        placeholder="Tell us about your mission..."
-                        required></textarea>
-
-                    </div>
-
-
-                    <button type="submit" class="submit-btn">
-                        Send Message <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-
-                </form>
-
-            </div>
-
-        </section>
-
-
-        <!-- FINAL CTA -->
-
-        <section class="final-cta">
-
-            <div class="container">
-
-                <div class="section-label">
-                    START BUILDING
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=900" alt="People working together">
                 </div>
 
-                <h2>
-                    Ready to build a stronger house
-                    for your mission?
-                </h2>
-
-                <p>
-                    Let's create digital systems that help
-                    your mission grow.
-                </p>
-
-                <a href="#contact" class="primary-btn">
-                    Work With Us <i class="fa-solid fa-arrow-right"></i>
-                </a>
-
             </div>
-
         </section>
 
     </main>
 
+    <footer id="contact">
+        <div class="container footer-content">
 
-    <!-- FOOTER -->
+            <div>
+                <a href="#" class="logo">
+                    Cause<span>House.</span>
+                </a>
 
-    <footer>
-
-        <div class="container">
-
-            <div class="footer-grid">
-
-                <div class="footer-about">
-
-                    <a href="#" class="logo">
-                        Cause<span>House.</span>
-                    </a>
-
-                    <p>
-                        A nonprofit-focused digital studio
-                        building websites, fundraising systems
-                        and infrastructure for mission-driven teams.
-                    </p>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h3>Explore</h3>
-
-                    <ul>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#work">Case Studies</a></li>
-                        <li><a href="#process">How We Work</a></li>
-                    </ul>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h3>Services</h3>
-
-                    <ul>
-                        <li><a href="#">Web Design</a></li>
-                        <li><a href="#">Fundraising</a></li>
-                        <li><a href="#">CRM Consulting</a></li>
-                        <li><a href="#">Analytics</a></li>
-                    </ul>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h3>Contact</h3>
-
-                    <ul>
-                        <li><a href="#contact">Work With Us</a></li>
-                        <li><a href="#">Email Us</a></li>
-                        <li><a href="#">LinkedIn</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-
-                </div>
-
+                <p>Building digital solutions for a better tomorrow.</p>
             </div>
 
-
-            <div class="footer-bottom">
-
-                <p>
-                    © 2026 CauseHouse Replica. Educational project.
-                </p>
-
-                <div class="social-icons">
-
-                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-
-                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-
-                </div>
-
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
 
         </div>
 
+        <div class="copyright">
+            <p>© 2026 CauseHouse. All Rights Reserved.</p>
+        </div>
     </footer>
-
-
 </body>
 </html>
