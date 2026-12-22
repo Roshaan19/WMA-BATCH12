@@ -1,164 +1,108 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Airbnb Homepage</title>
     <link rel="stylesheet" href="./style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/e7e04d35f2.js" crossorigin="anonymous"></script>
+    <title>Document</title>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-
     <header>
-
-        <!-- TOP NAVIGATION -->
-
         <nav class="top-nav">
-
             <div class="logo">
                 Airbnb
             </div>
-
             <div class="nav-center">
                 <a href="#">Stays</a>
                 <a href="#">Experiences</a>
             </div>
-
             <div class="nav-right">
                 <button>Airbnb your home</button>
                 <button>Menu</button>
-                <button class="profile-btn">☰ 👤</button>
+                <button class="profile-btn"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-user"></i></button>
             </div>
-
         </nav>
-
-        <!-- SEARCH BAR -->
-
         <div class="search-bar">
-
             <div class="search-item">
                 <b>Where</b>
                 <p>Search destinations</p>
             </div>
-
             <div class="search-item">
                 <b>Check in</b>
-                <p>Add dates</p>
+                <p>Add Dates</p>
             </div>
-
             <div class="search-item">
                 <b>Check out</b>
-                <p>Add dates</p>
+                <p>Add Dates</p>
             </div>
-
             <div class="search-item">
                 <b>Who</b>
                 <p>Add guests</p>
             </div>
-
-            <button class="search-btn">⌕</button>
-
+            <div class="search-btn">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
         </div>
-
-        <!-- CATEGORIES -->
-
         <nav class="categories">
-
             <div class="category">
-                <span>🏠</span>
-                <p>Icons</p>
+                <span> <i class="fa-solid fa-house-chimney"></i></span>
+                 <p>Cabins</p>
             </div>
 
             <div class="category">
-                <span>🏕️</span>
-                <p>Cabins</p>
+                 <span><i class="fa-solid fa-umbrella-beach"></i></span>
+                 <p>Beachfront</p>
             </div>
 
             <div class="category">
-                <span>🏖️</span>
-                <p>Beachfront</p>
+                 <span><i class="fa-solid fa-mountain-sun"></i></span>
+                 <p>Amazing views</p>
             </div>
 
             <div class="category">
-                <span>🏡</span>
-                <p>Amazing views</p>
+                 <span><i class="fa-solid fa-tree"></i></span>
+                 <p>National parks</p>
             </div>
 
             <div class="category">
-                <span>🌲</span>
-                <p>National parks</p>
+                 <span><i class="fa-solid fa-person-swimming"></i></span>
+                 <p>Amazing pools</p>
             </div>
 
             <div class="category">
-                <span>🏊</span>
-                <p>Amazing pools</p>
+                 <span><i class="fa-solid fa-chess-rook"></i></span>
+                 <p>Castles</p>
             </div>
 
             <div class="category">
-                <span>🏰</span>
-                <p>Castles</p>
+                 <span><i class="fa-solid fa-wheat-awn"></i></span>
+                 <p>Countryside</p>
             </div>
-
-            <div class="category">
-                <span>🌳</span>
-                <p>Countryside</p>
-            </div>
-
         </nav>
-
     </header>
 
-
-    <!-- MAIN -->
-
     <main>
-
         <section class="listings">
-
             <h2>Popular homes</h2>
-
             <div class="property-grid">
-
-                <!-- CARD 1 -->
-
-                <article class="property-card">
-
+                 <article class="property-card">
                     <img class="property-image"
                     src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700"
                     alt="Modern house">
-
                     <button class="favorite">♡</button>
-
                     <div class="property-info">
-
                         <div class="property-title">
                             <span>Luxury villa in California</span>
                             <span class="rating">★ 4.95</span>
                         </div>
-
                         <p>Mountain and garden views</p>
-                        <p>Dec 25 – 30</p>
-
+                        <p>Dec 25 - 30</p>
                         <p class="price">
                             <strong>$250</strong> night
                         </p>
-
                     </div>
-
                 </article>
-
-
-                <!-- CARD 2 -->
 
                 <article class="property-card">
 
@@ -186,9 +130,6 @@
 
                 </article>
 
-
-                <!-- CARD 3 -->
-
                 <article class="property-card">
 
                     <img class="property-image"
@@ -214,9 +155,6 @@
                     </div>
 
                 </article>
-
-
-                <!-- CARD 4 -->
 
                 <article class="property-card">
 
@@ -244,9 +182,6 @@
 
                 </article>
 
-
-                <!-- CARD 5 -->
-
                 <article class="property-card">
 
                     <img class="property-image"
@@ -272,9 +207,6 @@
                     </div>
 
                 </article>
-
-
-                <!-- CARD 6 -->
 
                 <article class="property-card">
 
@@ -302,9 +234,6 @@
 
                 </article>
 
-
-                <!-- CARD 7 -->
-
                 <article class="property-card">
 
                     <img class="property-image"
@@ -331,8 +260,6 @@
 
                 </article>
 
-
-                <!-- CARD 8 -->
 
                 <article class="property-card">
 
@@ -366,16 +293,11 @@
 
     </main>
 
-
-    <!-- FOOTER -->
-
     <footer>
 
         <h2 class="footer-title">Inspiration for future getaways</h2>
 
         <div class="footer-links">
-
-            <!-- SUPPORT -->
 
             <div class="footer-column">
 
@@ -391,9 +313,6 @@
 
             </div>
 
-
-            <!-- HOSTING -->
-
             <div class="footer-column">
 
                 <h3>Hosting</h3>
@@ -407,9 +326,6 @@
                 </ul>
 
             </div>
-
-
-            <!-- AIRBNB -->
 
             <div class="footer-column">
 
@@ -427,9 +343,6 @@
 
         </div>
 
-
-        <!-- FOOTER BOTTOM -->
-
         <div class="footer-bottom">
 
             <p>© 2026 Airbnb, Inc. All rights reserved.</p>
@@ -445,5 +358,4 @@
     </footer>
 
 </body>
-
 </html>
